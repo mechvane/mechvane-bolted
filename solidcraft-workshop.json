@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "mechvane-bolted",
+  "name": "Mechvane: Bolted connection",
+  "kind": "plugin",
+  "version": "0.3.0",
+  "licence": "Apache-2.0",
+  "min_app_version": "0.69.0",
+  "summary": "Bolts parts together in one step: drills them, picks the right screw length and seats screw, washers and nut.",
+  "description": "README.md",
+  "category": "mechanical",
+  "tags": ["bolts", "screws", "nuts", "fasteners", "bolted-connection", "bolt-circle", "assembly", "mechanical-engineering"],
+  "permissions": ["commands:inspect", "commands:model", "commands:parts", "commands:sketch", "commands:solid", "commands:view"],
+  "files": [
+    { "asset": "mechvane-bolted-0.3.0.zip", "role": "package" },
+    { "path": "images/cover.png", "role": "image" },
+    { "path": "images/nuts.png", "role": "image" }
+  ]
+}
