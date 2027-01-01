@@ -1,5 +1,7 @@
 # Mechvane: Bolted connection
 
+> **Source code, tests and issues:** [mechvane/mechvane, folder `plugins/bolted`](https://github.com/mechvane/mechvane/tree/main/plugins/bolted). This repository only holds the SolidCraft Workshop listing and the released package. Want to help or found a bug? Please [open an issue there](https://github.com/mechvane/mechvane/issues).
+
 A complete bolted connection in one step. Pick a face, a sketch point or a round edge: the plugin drills every part on the axis, takes screw, washers and nut from SolidCraft's parts library, seats them and joins them. One undo takes it all back.
 
 ![Six M8 screws on a bolt circle, placed in one step](images/cover.png)
@@ -30,7 +32,5 @@ Your AI agent can call the same entry as a tool.
 ## Part of Mechvane
 
 Mechvane is the open mechanical engineering layer for SolidCraft: design checks with sources, joints that survive part changes, collision and tolerance checks for assemblies, keyways and a knowledge catalog, for you and your agent. The full package is free: [mechvane.dev](https://mechvane.dev/).
-
-This repository holds the SolidCraft Workshop listing and the released package. The source code, tests and issues are in [github.com/mechvane/mechvane](https://github.com/mechvane/mechvane) under `plugins/bolted`.
 
 License: MIT OR Apache-2.0, at your option. The Workshop shows Apache-2.0.
