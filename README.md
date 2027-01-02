@@ -27,10 +27,10 @@ Your AI agent can call the same entry as a tool.
 
 - It works on the parts in the open design. The connection does not follow when you move a hole later: undo and place it again.
 - It does not replace a strength calculation such as VDI 2230.
-- No network and no file access. Needs SolidCraft 0.69 or newer; tested with 0.73.
+- No network and no file access. Needs SolidCraft 0.69 or newer; tested with 0.80.
 
 ## Part of Mechvane
 
-Mechvane is the open mechanical engineering layer for SolidCraft: design checks with sources, joints that survive part changes, collision and tolerance checks for assemblies, keyways and a knowledge catalog, for you and your agent. The full package is free: [mechvane.dev](https://mechvane.dev/).
+Mechvane is the open mechanical engineering layer for SolidCraft: design checks with sources, joints that survive part changes, collision and tolerance checks for assemblies, keyways, a drawing check and a knowledge catalog ([also as a plugin](https://workshop.solidcraft.io/plugin/nilsgollub/mechvane-knowledge)), for you and your agent. The full package is free: [mechvane.dev](https://mechvane.dev/).
 
 License: MIT OR Apache-2.0, at your option. The Workshop shows Apache-2.0.
