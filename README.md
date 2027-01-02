@@ -2,7 +2,9 @@
 
 > **Source code, tests and issues:** [mechvane/mechvane, folder `plugins/bolted`](https://github.com/mechvane/mechvane/tree/main/plugins/bolted). This repository only holds the SolidCraft Workshop listing and the released package. Want to help or found a bug? Please [open an issue there](https://github.com/mechvane/mechvane/issues).
 
-A complete bolted connection in one step. Pick a face, a sketch point or a round edge: the plugin drills every part on the axis, takes screw, washers and nut from SolidCraft's parts library, seats them and joins them. One undo takes it all back.
+**For you and your agent, on the same model.** A complete bolted connection in one step, from the ribbon or as one tool call.
+
+Pick a face, a sketch point or a round edge: the plugin drills every part on the axis, takes screw, washers and nut from SolidCraft's parts library, seats them and joins them. One undo takes it all back.
 
 ![Six M8 screws on a bolt circle, placed in one step](images/cover.png)
 
@@ -16,12 +18,20 @@ A complete bolted connection in one step. Pick a face, a sketch point or a round
 
 ![The nuts on the other side](images/nuts.png)
 
-## How to use it
+## In the window
 
 1. Go to the **Model** tab, group **Plugins**, and choose **Mechvane: Bolted connection**.
 2. Pick the place, choose the size and run it.
 
-Your AI agent can call the same entry as a tool.
+## With your AI agent
+
+SolidCraft's assistant and other AI agents call the same entry as a tool, with the same options and the same checks.
+
+- **One call instead of many:** holes, screw, washers, nut and joints together, so no step is forgotten.
+- **Clear answers:** it reports the chosen screw and any warnings, or refuses with the reason, so your agent can correct the call.
+- **Easy to take back:** what your agent placed comes off with one undo.
+
+Try: *Bolt these two flanges together with six M8 screws on a 120 mm circle.*
 
 ## Good to know
 
